@@ -10,6 +10,21 @@
         h3:not(:first-child) {
             margin-top: 1em;
         }
+
+        /* Black button to match the Amazon badge */
+        .btn.btn-glossy {
+            background-color: #000;
+            border: 1px solid #000;
+            border-radius: 10px;
+            color: #fff;
+            font-weight: 500;
+            padding: 0.65rem 1.5rem;
+        }
+
+        .btn.btn-glossy:hover {
+            background-color: #222;
+            color: #fff;
+        }
     </style>
 
     <meta charset="utf-8">
@@ -66,11 +81,6 @@
                         Now available at <a href="https://leanpub.com/code-is-for-humans">LeanPub.com</a> and <a
                             href="https://www.amazon.com/dp/B0CN6PQ42B">Amazon</a>.
                     </p>
-                    <p>
-                        <a href="https://www.amazon.com/dp/B0CN6PQ42B">
-                            <img src="amazon-button.png" class="img-fluid" style="max-width:60%; ">
-                        </a>
-                    </p>
                 </div>
             </div>
             <div class="col-md-1">
@@ -124,7 +134,7 @@
                 </a>
                 <br><br>
                 <a href="Code Is for Humans - Zohar Jackson - Ebook Edition.pdf" download>
-                    <button type="button" class="btn btn-dark">
+                    <button type="button" class="btn btn-glossy">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                              class="bi bi-download" viewBox="0 0 16 16">
                             <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
@@ -133,52 +143,33 @@
                         &nbsp; Download the Free PDF
                     </button>
                 </a>
-                <br><br>
-                <a href="https://leanpub.com/code-is-for-humans">
-                    <button type="button" class="btn btn-dark">
-                        &nbsp; Get the Free PDF at LeanPub
-                    </button>
-                </a>
             </div>
+        </div>
+        <hr class="mt-5">
+        <div class="text-center mt-4">
+            <h3 class="h-color">
+                Write to Me
+            </h3>
+            <p>
+                Have feedback? Got suggestions? Just want to complain? I would love to hear from you.
+            </p>
+            <p>
+                <a href="mailto:zohar@codeisforhumans.com" class="text-dark"><i class="fa fa-envelope"
+                                                                                aria-hidden="true"></i>
+                    zohar@codeisforhumans.com</a>
+            </p>
         </div>
         <!--        <div class="row d-flex justify-content-between ">-->
         <!--        </div>-->
     </main>
 
-
-    <footer style=";" class="small border-top mt-5">
-        <div class="container pt-4">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <h5 class="mb-3" style="">write to me</h5>
-                    <p>
-                        Have feedback? Got suggestions? Just want to complain? I would love to hear from you.
-                    </p>
-                    <p>
-                        <a href="mailto:zohar@codeisforhumans.com" class="text-dark"><i class="fa fa-envelope"
-                                                                                        aria-hidden="true"></i>
-                            zohar@codeisforhumans.com</a>
-                    </p>
-
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4 pd-2">
-                    <h5 class="mb-3" style="">links</h5>
-                    <ul class="list-unstyled mb-0">
-                        <li class="mb-1">
-                            <a href="https://twitter.com/codeisforhumans/" class="text-dark">Twitter</a>
-                        </li> <li class="mb-1">
-                            <a href="https://www.amazon.com/dp/B0CN6PQ42B" class="text-dark">Amazon</a>
-                        </li>
-                        <li class="mb-1">
-                            <a href="https://leanpub.com/code-is-for-humans" class="text-dark">LeanPub</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="text-center border-top p-3" style="">
-                © 2023 Copyright:
-                <a class="text-dark" href="https://CodeIsForHumans.com/">CodeIsForHumans.com</a>
-            </div>
+    <footer class="small border-top mt-5">
+        <div class="text-center p-3">
+            © <span id="copyright-year">2023</span> Copyright:
+            <a class="text-dark" href="https://CodeIsForHumans.com/">CodeIsForHumans.com</a>
+            <script>
+                document.getElementById('copyright-year').textContent = new Date().getFullYear();
+            </script>
         </div>
     </footer>
 </div>
